@@ -40,7 +40,7 @@ Look at the [subject](https://cdn.intra.42.fr/pdf/pdf/2362/42sh.en.pdf)
 ### Installation
 
 ```
-$ git clone https://github.com/fica99/42sh.git
+$ git clone https://github.com/ficarolls/42sh.git
 $ cd 42sh
 $ make
 ```
